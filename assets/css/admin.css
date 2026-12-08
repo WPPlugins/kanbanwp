@@ -1,0 +1,69 @@
+/**
+ * KanbanWP admin styles.
+ */
+
+.kanbanwp-admin .kanbanwp-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 12px 20px;
+	margin: 16px 0;
+	max-width: 720px;
+}
+
+.kanbanwp-admin .kanbanwp-card h2 {
+	margin-top: 6px;
+	font-size: 1.2em;
+}
+
+.kanbanwp-admin .kanbanwp-boards-table {
+	margin-top: 12px;
+}
+
+.kanbanwp-admin .kanbanwp-boards-table th {
+	font-weight: 600;
+}
+
+.kanbanwp-admin .kanbanwp-star {
+	color: #dba617;
+	font-size: 1.1em;
+	margin-left: 4px;
+}
+
+.kanbanwp-admin .kanbanwp-boards-table .row-actions a.kanbanwp-delete {
+	color: #b32d2e;
+}
+
+.kanbanwp-admin .kanbanwp-boards-table .row-actions a.kanbanwp-delete:hover {
+	color: #8c1f20;
+}
+
+.kanbanwp-admin .search-box {
+	margin: 8px 0 4px;
+}
+
+.kanbanwp-admin .search-box select {
+	margin-left: 6px;
+	vertical-align: baseline;
+}
+
+.kanbanwp-settings .nav-tab-wrapper {
+	margin-bottom: 16px;
+}
+
+.kanbanwp-settings .form-table {
+	max-width: 900px;
+}
+
+.kanbanwp-settings input.code {
+	font-family: Consolas, Monaco, monospace;
+}
+
+.kanbanwp-board-wrap #kanbanwp-app {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	min-height: 480px;
+	padding: 16px;
+	margin-top: 12px;
+}
